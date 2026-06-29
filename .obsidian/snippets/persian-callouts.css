@@ -1,0 +1,76 @@
+/* ============================================
+   Persian Callouts — ASP.NET Core Deep Dive Book
+   ============================================ */
+
+/* --- All callouts: RTL and font --- */
+.callout {
+  direction: rtl;
+  font-family: Vazirmatn, Vazir, IRANSans, Tahoma, Arial, sans-serif;
+}
+
+.callout-title {
+  font-weight: 700;
+  font-size: 1.05em;
+}
+
+.callout-content {
+  text-align: justify;
+  line-height: 1.7;
+}
+
+.callout-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* --- Abstract (Why it matters) --- */
+.callout[data-callout="abstract"] {
+  --callout-color: 37, 99, 235;
+  --callout-icon: lucide-sparkles;
+}
+
+/* --- Tip (Analogy) --- */
+.callout[data-callout="tip"] {
+  --callout-color: 245, 158, 11;
+  --callout-icon: lucide-lightbulb;
+}
+
+/* --- Warning (Pitfalls) --- */
+.callout[data-callout="warning"] {
+  --callout-color: 239, 68, 68;
+  --callout-icon: lucide-alert-triangle;
+}
+
+/* --- Example (Code/Scenarios) --- */
+.callout[data-callout="example"] {
+  --callout-color: 139, 92, 246;
+  --callout-icon: lucide-code-2;
+}
+
+/* --- Summary (خلاصه) --- */
+.callout[data-callout="summary"] {
+  --callout-color: 16, 185, 129;
+  --callout-icon: lucide-check-circle-2;
+}
+
+/* --- Quote (for تشبیه in some files) --- */
+.callout[data-callout="quote"] {
+  --callout-color: 107, 114, 128;
+  --callout-icon: lucide-message-square;
+}
+
+/* --- Info (general info) --- */
+.callout[data-callout="info"] {
+  --callout-color: 59, 130, 246;
+  --callout-icon: lucide-info;
+}
+
+/* --- Success --- */
+.callout[data-callout="success"] {
+  --callout-color: 34, 197, 94;
+  --callout-icon: lucide-check;
+}
+
+/* --- Remove extra margin for callouts inside callouts --- */
+.callout .callout {
+  margin-top: 0.5em;
+}
